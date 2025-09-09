@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../controllers/AgendamentoController.php';
 
@@ -27,12 +26,12 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['enviar_agendamento'])
     <title><?php echo isset($page_title) ? $page_title : 'Secretaria da Igreja'; ?></title>
 
     <link rel="stylesheet" href="/css/style.css">
-    <?php if(isset($additional_css) && is_array($additional_css)): ?>
-        <?php foreach($additional_css as $css): ?>
+    <?php if (isset($additional_css) && is_array($additional_css)): ?>
+        <?php foreach ($additional_css as $css): ?>
             <link rel="stylesheet" href="<?php echo $css; ?>">
         <?php endforeach; ?>
     <?php endif; ?>
-    
+
     <link rel="icon" type="image/png" href="/img/igreja.png">
     <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
@@ -62,33 +61,33 @@ if ($_SERVER["REQUEST_METHOD"] === "POST" && isset($_POST['enviar_agendamento'])
         </div>
 
         <ul class="nav-links" id="nav-links">
-            <li><a href="index.php" <?php echo (!isset($_GET['page']) || $_GET['page'] == 'home') ? 'class="active"' : ''; ?>>Home</a></li>
+            <li><a href="/index.php" <?php echo (!isset($_GET['page']) || $_GET['page'] == 'home') ? 'class="active"' : ''; ?>>Home</a></li>
             <li><a href="view/agendamento.php" <?php echo (isset($_GET['page']) && $_GET['page'] == 'agendamento') ? 'class="active"' : ''; ?>>Agendamentos</a></li>
             <li><a href="?page=dizimo" <?php echo (isset($_GET['page']) && $_GET['page'] == 'dizimo') ? 'class="active"' : ''; ?>>Dízimo</a></li>
-            <li><a href="eventos.php" <?php echo (isset($_GET['page']) && $_GET['page'] == 'eventos') ? 'class="active"' : ''; ?>>Eventos</a></li>
-           
+            <li><a href="/eventos.php" <?php echo (isset($_GET['page']) && $_GET['page'] == 'eventos') ? 'class="active"' : ''; ?>>Eventos</a></li>
+
 
             <li class="dropdown">
                 <button class="btn-btn-secondary-dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
                     Saiba mais sobre
                 </button>
                 <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="santos.php">Santos</a></li>
-                    <li><a class="dropdown-item" href="oracoes.php">Orações</a></li>
-                 
-                    <li><a class="dropdown-item" href="servicos.php">Serviços</a></li>
-                  
-                    <li><a class="dropdown-item" href="perguntas.php">Perguntas</a></li>
+                    <li><a class="dropdown-item" href="/santos.php">Santos</a></li>
+                    <li><a class="dropdown-item" href="/oracoes.php">Orações</a></li>
+
+                    <li><a class="dropdown-item" href="/servicos.php">Serviços</a></li>
+
+                    <li><a class="dropdown-item" href="/perguntas.php">Perguntas</a></li>
                 </ul>
             </li>
-            <li><a href="contato.php" <?php echo (isset($_GET['page']) && $_GET['page'] == 'contato') ? 'class="active"' : ''; ?>>Contato</a></li>
+            <li><a href="/contato.php" <?php echo (isset($_GET['page']) && $_GET['page'] == 'contato') ? 'class="active"' : ''; ?>>Contato</a></li>
         </ul>
     </header>
 
     <hr class="tt">
 
     <script>
-        document.getElementById('hamburger').addEventListener('click', function () {
+        document.getElementById('hamburger').addEventListener('click', function() {
             document.getElementById('nav-links').classList.toggle('active');
         });
     </script>

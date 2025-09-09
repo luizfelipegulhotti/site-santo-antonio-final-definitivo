@@ -1,43 +1,42 @@
 <?php include 'includes/header.php'; ?>
 <link rel="stylesheet" href="css/santos.css">
 
-    <div class="main-layout">
-  
-        <div class="circles-section">
-            <div class="content-wrapper">
-                <div class="container">
-                    <div class="main-circle">
-                        <img src="img/Sao-Bento-e-a-Medalha.jpeg" alt="Imagem Principal" class="main-image" id="mainImage">
-                    </div>
+<div class="main-layout">
 
-                    <div class="orbital-system" id="orbitalSystem"></div>
-
-                    <div class="controls">
-                        <div class="arrow arrow-left" id="prevBtn"></div>
-                        <div class="arrow arrow-right" id="nextBtn"></div>
-                    </div>
+    <div class="circles-section">
+        <div class="content-wrapper">
+            <div class="container">
+                <div class="main-circle">
+                    <img src="img/Sao-Bento-e-a-Medalha.jpeg" alt="Imagem Principal" class="main-image" id="mainImage">
                 </div>
-            </div>
-        </div>
 
-        <!-- CARDS PARA MOBILE -->
-        <div class="saints-cards" id="saintsCards"></div>
+                <div class="orbital-system" id="orbitalSystem"></div>
 
-        <!-- SEÇÃO DO TEXTO - LADO DIREITO -->
-        <div class="text-section">
-            <div class="saobento" data-aos="fade-up">
-                <h1 id="nome">Santo Antônio</h1>
-                <hr>
-                <p id="texto">Selecione um santo no círculo ao lado para ver sua história...</p>
+                <div class="controls">
+                    <div class="arrow arrow-left" id="prevBtn"></div>
+                    <div class="arrow arrow-right" id="nextBtn"></div>
+                </div>
             </div>
         </div>
     </div>
 
+    <!-- CARDS PARA MOBILE -->
+    <div class="saints-cards" id="saintsCards"></div>
+
+    <!-- SEÇÃO DO TEXTO - LADO DIREITO -->
+    <div class="text-section">
+        <div class="saobento" data-aos="fade-up">
+            <h1 id="nome">Santo Antônio</h1>
+            <hr>
+            <p id="texto">Selecione um santo no círculo ao lado para ver sua história...</p>
+        </div>
+    </div>
+</div>
+
 <script>
-    document.addEventListener('DOMContentLoaded', function () {
- 
-        const items = [
-            {
+    document.addEventListener('DOMContentLoaded', function() {
+
+        const items = [{
                 id: 1,
                 smallImage: "img/santoantoniomenor.png",
                 bgImage: "img/santoantonio_1920x1920.png",
@@ -55,29 +54,29 @@
                 id: 3,
                 smallImage: "img/saojosemenor.jpg",
                 bgImage: "img/saojose_1920x1920.jpg",
-                text:"São José é uma figura central na religião católica, considerado esposo de Maria e pai adotivo de Jesus. Ele é celebrado no dia 19 de março e é venerado como padroeiro dos trabalhadores, das famílias e do estado do Ceará. São José é também patrono universal da Igreja Católica. São José é o esposo da Virgem Maria e o pai adotivo de Jesus, desempenhando um papel crucial na história da salvação. Era um carpinteiro, uma profissão que representa o trabalho e a dedicação. Foi declarado patrono universal da Igreja pelo Papa Pio IX. É comemorado em 19 de março, dia em que a Igreja Católica celebra a festa de São José. Milagre da fonte -Um jovem pastor, obedecendo à instrução de mover a rocha, encontrou uma fonte de água pura sob ela, um milagre discreto mas com grande significado, segundo Regina Fidei.",
-                nome:"São José"
+                text: "São José é uma figura central na religião católica, considerado esposo de Maria e pai adotivo de Jesus. Ele é celebrado no dia 19 de março e é venerado como padroeiro dos trabalhadores, das famílias e do estado do Ceará. São José é também patrono universal da Igreja Católica. São José é o esposo da Virgem Maria e o pai adotivo de Jesus, desempenhando um papel crucial na história da salvação. Era um carpinteiro, uma profissão que representa o trabalho e a dedicação. Foi declarado patrono universal da Igreja pelo Papa Pio IX. É comemorado em 19 de março, dia em que a Igreja Católica celebra a festa de São José. Milagre da fonte -Um jovem pastor, obedecendo à instrução de mover a rocha, encontrou uma fonte de água pura sob ela, um milagre discreto mas com grande significado, segundo Regina Fidei.",
+                nome: "São José"
             },
             {
                 id: 4,
                 smallImage: "img/carlomenor.png",
                 bgImage: "img/carlodefundo.png",
-                text:"Carlo Acutis foi um adolescente italiano, beatificado pela Igreja Católica em 2020, conhecido por sua paixão pela tecnologia e sua fé. Ele morreu de leucemia em 2006, aos 15 anos, mas seu legado perdura. Era um gênio da informática e usava seu conhecimento para criar sites e divulgar a fé, sendo apelidado de influenciador de Deus. Desenvolveu um site para catalogar milagres eucarísticos, mostrando seu amor por Jesus na Eucaristia. Foi beatificado em 2020 devido a um milagre atribuído a ele, a cura de um menino no Brasil com uma doença congênita. Um segundo milagre foi reconhecido, envolvendo a cura de uma jovem estudante universitária italiana que sofreu um traumatismo craniano, segundo a BBC.",
-                nome:"Beato Carlos Acutis"
+                text: "Carlo Acutis foi um adolescente italiano, beatificado pela Igreja Católica em 2020, conhecido por sua paixão pela tecnologia e sua fé. Ele morreu de leucemia em 2006, aos 15 anos, mas seu legado perdura. Era um gênio da informática e usava seu conhecimento para criar sites e divulgar a fé, sendo apelidado de influenciador de Deus. Desenvolveu um site para catalogar milagres eucarísticos, mostrando seu amor por Jesus na Eucaristia. Foi beatificado em 2020 devido a um milagre atribuído a ele, a cura de um menino no Brasil com uma doença congênita. Um segundo milagre foi reconhecido, envolvendo a cura de uma jovem estudante universitária italiana que sofreu um traumatismo craniano, segundo a BBC.",
+                nome: "Beato Carlos Acutis"
             },
             {
                 id: 5,
                 smallImage: "img/saojoaopaulomenor.png",
                 bgImage: "img/saojoaopaulo_1920x1920.jpg",
-                text:"São João Paulo II é padroeiro dos jovens, das famílias, da Jornada Mundial da Juventude e também co-padroeiro da Europa. Ele também é considerado o Papa da Juventude e Papa Peregrino, devido à sua dedicação à Igreja e às suas viagens ao redor do mundo. João Paulo II foi canonizado, tornando-se santo, devido à sua vida de grande fé, virtudes cristãs e milagres atribuídos à sua intercessão. A Igreja Católica reconheceu que João Paulo II vivia uma vida virtuosa, com um profundo relacionamento com Deus, e que sua morte foi seguida de milagres, como a cura de uma freira francesa que sofria de mal de Parkinson.",
-                nome:"São João Paulo II"
+                text: "São João Paulo II é padroeiro dos jovens, das famílias, da Jornada Mundial da Juventude e também co-padroeiro da Europa. Ele também é considerado o Papa da Juventude e Papa Peregrino, devido à sua dedicação à Igreja e às suas viagens ao redor do mundo. João Paulo II foi canonizado, tornando-se santo, devido à sua vida de grande fé, virtudes cristãs e milagres atribuídos à sua intercessão. A Igreja Católica reconheceu que João Paulo II vivia uma vida virtuosa, com um profundo relacionamento com Deus, e que sua morte foi seguida de milagres, como a cura de uma freira francesa que sofria de mal de Parkinson.",
+                nome: "São João Paulo II"
             },
             {
                 id: 6,
                 smallImage: "img/medalha.jpg",
                 bgImage: "img/saodentodefundo.png",
-                text:"São Bento é o santo padroeiro da Europa, dos arquitetos e é comumente invocado como protetor contra o mal, incluindo a inveja, o olho gordo, sequestros, assaltos e brigas em família. Além disso, a tradição popular também o considera protetor contra a picada de cobras. São Bento representa um conjunto de valores e símbolos que o tornam uma figura central na cultura cristã, particularmente na cultura católica. É o santo padroeiro da Europa e da Alemanha, e é reverenciado como protetor contra o mal, tentações, influências malignas e perigos espirituais. A sua história e os ensinamentos que inspiraram a fundação da Ordem dos Beneditinos são fontes de inspiração e devoção para muitos cristãos. São Bento mostrou com seus milagres possuir muitos dons. Ele tinha o dom da profecia, o poder da bilocação, enxergava o demônio, ensinou conscientemente através de sonhos, exorcizou, curou, operou ressurreições e, sobretudo, realizou muitos milagres por meio de uma oração e de uma benção extremamente poderosas.",
-                nome:"São Bento"
+                text: "São Bento é o santo padroeiro da Europa, dos arquitetos e é comumente invocado como protetor contra o mal, incluindo a inveja, o olho gordo, sequestros, assaltos e brigas em família. Além disso, a tradição popular também o considera protetor contra a picada de cobras. São Bento representa um conjunto de valores e símbolos que o tornam uma figura central na cultura cristã, particularmente na cultura católica. É o santo padroeiro da Europa e da Alemanha, e é reverenciado como protetor contra o mal, tentações, influências malignas e perigos espirituais. A sua história e os ensinamentos que inspiraram a fundação da Ordem dos Beneditinos são fontes de inspiração e devoção para muitos cristãos. São Bento mostrou com seus milagres possuir muitos dons. Ele tinha o dom da profecia, o poder da bilocação, enxergava o demônio, ensinou conscientemente através de sonhos, exorcizou, curou, operou ressurreições e, sobretudo, realizou muitos milagres por meio de uma oração e de uma benção extremamente poderosas.",
+                nome: "São Bento"
             }
         ];
 
@@ -100,7 +99,7 @@
                 const card = document.createElement('div');
                 card.className = 'saint-card';
                 card.setAttribute('data-index', index);
-                
+
                 card.innerHTML = `
                     <img src="${item.smallImage}" alt="${item.nome}" class="saint-card-image">
                     <div class="saint-card-content">
@@ -108,11 +107,11 @@
                         <div class="saint-card-text">${item.text}</div>
                     </div>
                 `;
-                
+
                 card.addEventListener('click', function() {
                     setActiveItem(index);
                 });
-                
+
                 saintsCards.appendChild(card);
             });
         }
@@ -120,7 +119,7 @@
         // Função para posicionar os círculos pequenos ao redor do círculo principal
         function createOrbitalItems() {
             if (isMobile) return;
-            
+
             orbitalSystem.innerHTML = '';
             const orbitalWidth = orbitalSystem.offsetWidth;
             const orbitalHeight = orbitalSystem.offsetHeight;
@@ -146,7 +145,7 @@
                 img.alt = `Miniatura ${index + 1}`;
                 smallCircle.appendChild(img);
 
-                smallCircle.addEventListener('click', function () {
+                smallCircle.addEventListener('click', function() {
                     setActiveItem(index);
                 });
 
@@ -192,7 +191,7 @@
         // Função para girar o sistema orbital para uma posição específica
         function rotateToPosition(targetDegree) {
             if (isMobile) return;
-            
+
             let diff = (targetDegree - rotationDegree) % 360;
             if (diff < -180) diff += 360;
             if (diff > 180) diff -= 360;
@@ -223,7 +222,7 @@
         if (prevBtn) prevBtn.addEventListener('click', goToPrev);
 
         // Teclas de seta para navegação (apenas desktop)
-        document.addEventListener('keydown', function (e) {
+        document.addEventListener('keydown', function(e) {
             if (!isMobile) {
                 if (e.key === 'ArrowRight') {
                     goToNext();
@@ -236,13 +235,13 @@
         // Função de inicialização
         function initialize() {
             isMobile = window.innerWidth <= 768;
-            
+
             if (isMobile) {
                 createSaintsCards();
             } else {
                 createOrbitalItems();
             }
-            
+
             setActiveItem(0, false);
         }
 
@@ -250,7 +249,7 @@
         window.addEventListener('resize', function() {
             const wasMobile = isMobile;
             isMobile = window.innerWidth <= 768;
-            
+
             if (wasMobile !== isMobile) {
                 initialize();
             }

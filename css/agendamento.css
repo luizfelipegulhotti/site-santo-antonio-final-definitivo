@@ -1,11 +1,11 @@
 :root {
     --cor-primaria: #301212;
-    
-    
+
+
 }
 
 body {
-     font-family: 'Arial', sans-serif;
+    font-family: 'Arial', sans-serif;
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
     margin: 0;
@@ -35,7 +35,7 @@ header {
     align-items: center;
 }
 
-.container-agem{
+.container-agem {
     max-width: 900px;
     margin: 0 auto;
     padding: 2rem;
@@ -110,9 +110,9 @@ textarea.form-control {
 }
 
 .btn {
-    background-color:#301212 !important;
+    background-color: #301212 !important;
     color: #ffc107 !important;
-  
+
     border: none;
     padding: 1rem 2rem;
     font-size: 1.1rem;
@@ -147,14 +147,16 @@ textarea.form-control {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px 0; /* Adicionada margem superior e inferior */
+    padding: 20px 0;
+    /* Adicionada margem superior e inferior */
 }
 
 .padre-img img {
     max-width: 100%;
     height: auto;
     border-radius: 4px;
-    margin: 10px 0; /* Margem adicional para as imagens */
+    margin: 10px 0;
+    /* Margem adicional para as imagens */
 }
 
 .padre-info {
@@ -213,15 +215,20 @@ textarea.form-control {
 }
 
 @keyframes fadeIn {
-    from { opacity: 0; }
-    to { opacity: 1; }
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
 }
 
 @media (max-width: 768px) {
     .form-grid {
         grid-template-columns: 1fr;
     }
-    
+
     .padres-grid {
         grid-template-columns: 1fr;
     }

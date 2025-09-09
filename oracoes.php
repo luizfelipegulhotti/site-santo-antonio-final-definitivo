@@ -3,20 +3,20 @@
 <div class="container-oracao">
     <div class="info-santo">
         <div class="imagem-santo">
-           <img src="img/santo-estevam.jpg" alt="">
+            <img src="img/santo-estevam.jpg" alt="">
         </div>
         <div class="info-conteudo">
             <h2>Quem foi Santo Estêvão</h2>
             <p>Santo Estêvão foi o primeiro mártir (protomártir) da Igreja Católica, conforme relatado nos Atos dos Apóstolos. Seu nome significa "coroa" ou "coroado" em grego, simbolizando a recompensa celestial que recebeu por seu testemunho de fé.</p>
-            
+
             <p>Foi um dos sete diáconos escolhidos pelos apóstolos para ajudar na distribuição de alimentos e assistência aos necessitados na comunidade cristã primitiva. Conhecido por sua fé ardente, sabedoria e eloqüência, realizou grandes prodígios e sinais entre o povo.</p>
-            
+
             <p>Estêvão foi falsamente acusado de blasfêmia contra Moisés e contra Deus. Durante seu julgamento perante o Sinédrio, defendeu corajosamente sua fé e teve uma visão de Jesus à direita de Deus. Isto enfureceu seus acusadores, que o arrastaram para fora da cidade e o apedrejaram até a morte. Seu último ato foi pedir perdão para seus assassinos, seguindo o exemplo de Cristo.</p>
-            
+
             <p>Seu martírio ocorreu por volta do ano 34 d.C., e é comemorado em 26 de dezembro, logo após o Natal.</p>
         </div>
     </div>
-    
+
     <h2>Símbolos de Santo Estêvão</h2>
     <div class="simbolo-container">
         <div class="simbolo-item">
@@ -32,7 +32,7 @@
             <div class="simbolo-nome">Pedras</div>
             <div class="simbolo-descricao">Representam seu martírio por apedrejamento</div>
         </div>
-        
+
         <div class="simbolo-item">
             <div class="simbolo-circulo">
                 <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
@@ -43,7 +43,7 @@
             <div class="simbolo-nome">Palma</div>
             <div class="simbolo-descricao">Símbolo universal do martírio</div>
         </div>
-        
+
         <div class="simbolo-item">
             <div class="simbolo-circulo">
                 <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
@@ -59,9 +59,9 @@
             <div class="simbolo-descricao">Seu nome significa "coroa" em grego</div>
         </div>
     </div>
-    
+
     <h2>Orações a Santo Estêvão</h2>
-    
+
     <div class="oracao">
         <div class="oracao-titulo">
             <span class="simbolo">
@@ -77,7 +77,7 @@
         <p>Especialmente vos peço (fazer o pedido). Confio em vossa poderosa intercessão, Santo Estêvão, e espero alcançar do Senhor as graças que necessito.</p>
         <p>Amém.</p>
     </div>
-    
+
     <div class="oracao">
         <div class="oracao-titulo">
             <span class="simbolo">
@@ -93,7 +93,7 @@
         <p>Que vossa intercessão me alcance a força para transformar os momentos de dor e injustiça em oportunidades de crescimento espiritual e testemunho de amor cristão.</p>
         <p>Amém.</p>
     </div>
-    
+
     <div class="oracao">
         <div class="oracao-titulo">
             <span class="simbolo">
@@ -105,41 +105,41 @@
             Ladainha de Santo Estêvão
         </div>
         <p>Senhor, tende piedade de nós.<br>
-        Cristo, tende piedade de nós.<br>
-        Senhor, tende piedade de nós.</p>
-        
+            Cristo, tende piedade de nós.<br>
+            Senhor, tende piedade de nós.</p>
+
         <p>Cristo, ouvi-nos.<br>
-        Cristo, atendei-nos.</p>
-        
+            Cristo, atendei-nos.</p>
+
         <p>Deus Pai Celeste, tende piedade de nós.<br>
-        Deus Filho, Redentor do mundo, tende piedade de nós.<br>
-        Deus Espírito Santo, tende piedade de nós.<br>
-        Santíssima Trindade, que sois um só Deus, tende piedade de nós.</p>
-        
+            Deus Filho, Redentor do mundo, tende piedade de nós.<br>
+            Deus Espírito Santo, tende piedade de nós.<br>
+            Santíssima Trindade, que sois um só Deus, tende piedade de nós.</p>
+
         <p>Santo Estêvão, protomártir, rogai por nós.<br>
-        Santo Estêvão, fiel diácono da Igreja, rogai por nós.<br>
-        Santo Estêvão, cheio de fé e do Espírito Santo, rogai por nós.<br>
-        Santo Estêvão, que vistes os céus abertos, rogai por nós.<br>
-        Santo Estêvão, que contemplastes Jesus à direita de Deus, rogai por nós.<br>
-        Santo Estêvão, que perdoastes vossos perseguidores, rogai por nós.<br>
-        Santo Estêvão, que seguistes perfeitamente o exemplo de Cristo, rogai por nós.<br>
-        Santo Estêvão, coroa gloriosa dos mártires, rogai por nós.</p>
-        
+            Santo Estêvão, fiel diácono da Igreja, rogai por nós.<br>
+            Santo Estêvão, cheio de fé e do Espírito Santo, rogai por nós.<br>
+            Santo Estêvão, que vistes os céus abertos, rogai por nós.<br>
+            Santo Estêvão, que contemplastes Jesus à direita de Deus, rogai por nós.<br>
+            Santo Estêvão, que perdoastes vossos perseguidores, rogai por nós.<br>
+            Santo Estêvão, que seguistes perfeitamente o exemplo de Cristo, rogai por nós.<br>
+            Santo Estêvão, coroa gloriosa dos mártires, rogai por nós.</p>
+
         <p>Cordeiro de Deus, que tirais o pecado do mundo, perdoai-nos, Senhor.<br>
-        Cordeiro de Deus, que tirais o pecado do mundo, ouvi-nos, Senhor.<br>
-        Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.</p>
-        
+            Cordeiro de Deus, que tirais o pecado do mundo, ouvi-nos, Senhor.<br>
+            Cordeiro de Deus, que tirais o pecado do mundo, tende piedade de nós.</p>
+
         <p>V. Rogai por nós, glorioso Santo Estêvão.<br>
-        R. Para que sejamos dignos das promessas de Cristo.</p>
-        
+            R. Para que sejamos dignos das promessas de Cristo.</p>
+
         <p><strong>Oremos:</strong></p>
         <p>Ó Deus, que nos destes em Santo Estêvão um exemplo admirável de fé e fortaleza, concedei-nos a graça de imitá-lo no amor aos inimigos, já que celebramos o dia de sua entrada na glória. Por Nosso Senhor Jesus Cristo, vosso Filho, que é Deus convosco na unidade do Espírito Santo.</p>
         <p>Amém.</p>
     </div>
-    
+
     <h2>Novena a Santo Estêvão</h2>
     <p>A novena a Santo Estêvão geralmente é rezada nos nove dias que antecedem sua festa, de 17 a 25 de dezembro. Cada dia segue uma estrutura semelhante:</p>
-    
+
     <div class="oracao">
         <div class="oracao-titulo">
             <span class="simbolo">
@@ -152,17 +152,17 @@
         </div>
         <p><strong>1. Sinal da Cruz</strong></p>
         <p>Em nome do Pai, do Filho e do Espírito Santo. Amém.</p>
-        
+
         <p><strong>2. Ato de Contrição</strong></p>
         <p>Meu Deus, eu me arrependo de todo o coração de vos ter ofendido, porque sois tão bom e amável. Prometo, com vossa graça, não mais pecar. Meu Jesus, misericórdia.</p>
-        
+
         <p><strong>3. Oração Inicial (para todos os dias)</strong></p>
         <p>Glorioso Santo Estêvão, cheio de graça e fortaleza, que realizastes prodígios e milagres entre o povo, intercedei por nós junto ao Senhor. Vós, que enfrentastes com coragem a perseguição e o martírio, ajudai-nos a perseverar na fé mesmo nas dificuldades. Vós, que perdoastes vossos perseguidores, ensinai-nos o verdadeiro amor cristão. Obtende-nos do Senhor as graças de que necessitamos, especialmente (fazer o pedido). Por Cristo, nosso Senhor. Amém.</p>
-        
+
         <p><strong>4. Meditação do dia</strong> (cada dia tem uma meditação específica sobre um aspecto da vida e virtudes de Santo Estêvão)</p>
-        
+
         <p><strong>5. Pai-Nosso, Ave-Maria e Glória</strong></p>
-        
+
         <p><strong>6. Oração Final (para todos os dias)</strong></p>
         <p>Ó Deus, que fizestes brilhar as primícias dos vossos mártires com a glória de Santo Estêvão, que rogou até mesmo pelos seus perseguidores, concedei-nos a graça de imitar seu exemplo e amar também os nossos inimigos. Por Nosso Senhor Jesus Cristo, vosso Filho, na unidade do Espírito Santo. Amém.</p>
     </div>

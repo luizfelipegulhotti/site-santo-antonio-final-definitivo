@@ -1,7 +1,7 @@
 <?php
 // eventos.php
 
- include 'includes/header.php'; 
+include 'includes/header.php';
 
 require_once 'classes/EventManager.php';
 
@@ -19,15 +19,25 @@ if (!empty($searchTerm) || $filterType !== 'all') {
 }
 
 $monthNames = [
-    1 => 'Janeiro', 2 => 'Fevereiro', 3 => 'Março', 4 => 'Abril',
-    5 => 'Maio', 6 => 'Junho', 7 => 'Julho', 8 => 'Agosto',
-    9 => 'Setembro', 10 => 'Outubro', 11 => 'Novembro', 12 => 'Dezembro'
+    1 => 'Janeiro',
+    2 => 'Fevereiro',
+    3 => 'Março',
+    4 => 'Abril',
+    5 => 'Maio',
+    6 => 'Junho',
+    7 => 'Julho',
+    8 => 'Agosto',
+    9 => 'Setembro',
+    10 => 'Outubro',
+    11 => 'Novembro',
+    12 => 'Dezembro'
 ];
 ?>
 <link rel="stylesheet" href="css/eventos.css">
+
 <body>
 
- 
+
 
     <div class="container-eve">
         <div class="month-nav">
@@ -55,10 +65,10 @@ $monthNames = [
                 <input type="hidden" name="month" value="<?php echo $currentMonth; ?>">
                 <input type="hidden" name="year" value="<?php echo $currentYear; ?>">
             </form>
-            
+
             <a href="calendario.php" id="btn-view-calendar" class="btn btn-primary">
                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                    <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5zM1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4H1z"/>
+                    <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5zM1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4H1z" />
                 </svg>
                 Ver Calendário Completo
             </a>
@@ -97,7 +107,7 @@ $monthNames = [
                                     <span class="event-icon">📍</span>
                                     <span><?php echo htmlspecialchars($event['location']); ?></span>
                                 </div>
-                                
+
                                 <?php if (!empty($event['priest'])): ?>
                                     <div class="event-detail">
                                         <span class="event-icon">👨‍🦱</span>
@@ -125,8 +135,8 @@ $monthNames = [
                         <div class="event-footer">
                             <a href="add-calendar.php?id=<?php echo $event['id']; ?>" class="btn-calendar">
                                 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/>
-                                    <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+                                    <path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z" />
+                                    <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z" />
                                 </svg>
                                 Adicionar ao Calendário
                             </a>

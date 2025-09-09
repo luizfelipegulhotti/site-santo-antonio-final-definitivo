@@ -1,4 +1,3 @@
-
 <?php include __DIR__ . '/../includes/header.php'; ?>
 <link rel="stylesheet" href="/css/agendamento.css">
 
@@ -9,10 +8,10 @@
     <div class="intro">
         <h2>Solicite uma Reunião com Nossos Padres</h2>
         <p>Estamos aqui para auxiliá-lo em suas necessidades espirituais e pastorais. Nossos padres estão disponíveis para aconselhamento espiritual, confissões, direção espiritual, bênçãos especiais, preparação para sacramentos, ou quaisquer outras necessidades pastorais.</p>
-        
+
         <p>Para agendar um encontro, preencha o formulário abaixo com suas informações e motivo da visita. Nossa secretaria entrará em contato para confirmar sua solicitação no prazo de até 24 horas úteis.</p>
     </div>
-    
+
     <h2>Nossos Sacerdotes</h2>
     <div class="padres-grid">
         <div class="padre-card">
@@ -23,7 +22,7 @@
                 <h3 class="padre-nome">Tio gregy</h3>
                 <p><strong>Pároco</strong></p>
                 <p>Deve ter uns 40 e poucos, carinha do balaco baco kkkkkk</p>
-                
+
                 <div class="disponibilidade">
                     <h4>Disponibilidade:</h4>
                     <ul>
@@ -34,16 +33,16 @@
                 </div>
             </div>
         </div>
-        
+
         <div class="padre-card">
             <div class="padre-img">
-               <img src="/img/valdecir-liss-13-02-2020-13-49-08.jpg" alt="">
+                <img src="/img/valdecir-liss-13-02-2020-13-49-08.jpg" alt="">
             </div>
             <div class="padre-info">
                 <h3 class="padre-nome">Padre Valdecir</h3>
                 <p><strong>Vigário Paroquial</strong></p>
                 <p>Padre que faz coisas de padre, deve ter uns 30</p>
-                
+
                 <div class="disponibilidade">
                     <h4>Disponibilidade:</h4>
                     <ul>
@@ -55,7 +54,7 @@
             </div>
         </div>
     </div>
-    
+
     <div class="instrucoes">
         <h3>Como funciona o atendimento:</h3>
         <ol>
@@ -65,33 +64,33 @@
             <li>Em caso de urgência, mencione no formulário ou entre em contato por telefone: (00) 0000-0000.</li>
         </ol>
     </div>
-    
+
     <div class="form-container">
         <h2>Formulário de Agendamento</h2>
-        
-        <?php
-if (!empty($mensagem_sucesso))  $mensagem_sucesso;
-if (!empty($mensagem_erro))  $mensagem_erro;
-?>
 
-        
+        <?php
+        if (!empty($mensagem_sucesso))  $mensagem_sucesso;
+        if (!empty($mensagem_erro))  $mensagem_erro;
+        ?>
+
+
         <form id="agendamento-form" method="POST" action="<?php echo $_SERVER['PHP_SELF']; ?>">
             <div class="form-grid">
                 <div class="form-group">
                     <label for="nome">Nome Completo:</label>
                     <input type="text" id="nome" name="nome" class="form-control" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="telefone">Telefone:</label>
                     <input type="tel" id="telefone" name="telefone" class="form-control" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="email">E-mail:</label>
                     <input type="email" id="email" name="email" class="form-control" required>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="padre">Padre Solicitado:</label>
                     <select id="padre" name="padre" class="form-control" required>
@@ -102,7 +101,7 @@ if (!empty($mensagem_erro))  $mensagem_erro;
                     </select>
                 </div>
             </div>
-            
+
             <div class="form-group">
                 <label for="tipo-atendimento">Tipo de Atendimento:</label>
                 <select id="tipo-atendimento" name="tipo-atendimento" class="form-control" required>
@@ -115,12 +114,12 @@ if (!empty($mensagem_erro))  $mensagem_erro;
                     <option value="Outro">Outro (especifique)</option>
                 </select>
             </div>
-            
+
             <div class="form-group">
                 <label for="data-preferencial">Data Preferencial:</label>
                 <input type="date" id="data-preferencial" name="data-preferencial" class="form-control" required>
             </div>
-            
+
             <div class="form-grid">
                 <div class="form-group">
                     <label for="horario-preferencial">Horário Preferencial:</label>
@@ -135,18 +134,18 @@ if (!empty($mensagem_erro))  $mensagem_erro;
                         <option value="17:00">17:00</option>
                     </select>
                 </div>
-                
+
                 <div class="form-group">
                     <label for="alternativa">Data/Horário Alternativo:</label>
                     <input type="text" id="alternativa" name="alternativa" class="form-control" placeholder="Ex: Terça-feira à tarde">
                 </div>
             </div>
-            
+
             <div class="form-group">
                 <label for="motivo">Motivo da Reunião (breve descrição):</label>
                 <textarea id="motivo" name="motivo" class="form-control" placeholder="Descreva brevemente o motivo da reunião para melhor prepararmos o atendimento..." required></textarea>
             </div>
-            
+
             <div class="form-group">
                 <label for="urgencia">É uma situação urgente?</label>
                 <select id="urgencia" name="urgencia" class="form-control">
@@ -154,7 +153,7 @@ if (!empty($mensagem_erro))  $mensagem_erro;
                     <option value="Sim">Sim, preciso de atendimento o mais rápido possível</option>
                 </select>
             </div>
-            
+
             <div class="info-box">
                 <p><strong>Nota:</strong> Para confissões nos horários regulares, não é necessário agendamento. Confira os horários de confissão na igreja:</p>
                 <ul>
@@ -162,7 +161,7 @@ if (!empty($mensagem_erro))  $mensagem_erro;
                     <li>Sábados: 9h às 11h</li>
                 </ul>
             </div>
-            
+
             <button type="submit" name="enviar_agendamento" class="btn" id="submit-btn">Solicitar Agendamento</button>
         </form>
     </div>
@@ -183,25 +182,25 @@ if (!empty($mensagem_erro))  $mensagem_erro;
 "></div>
 
 <script>
-function mostrarPopup(msg) {
-    const popup = document.getElementById('popupMensagem');
-    popup.textContent = msg;
-    popup.style.display = 'block';
+    function mostrarPopup(msg) {
+        const popup = document.getElementById('popupMensagem');
+        popup.textContent = msg;
+        popup.style.display = 'block';
 
-    setTimeout(() => {
-        popup.style.display = 'none';
-    }, 5500); // 
-}
+        setTimeout(() => {
+            popup.style.display = 'none';
+        }, 5500); // 
+    }
 
-// Se existir mensagem de sucesso, mostra popup
-<?php if (!empty($mensagem_sucesso)) : ?>
-    mostrarPopup(<?= json_encode($mensagem_sucesso) ?>);
-<?php endif; ?>
+    // Se existir mensagem de sucesso, mostra popup
+    <?php if (!empty($mensagem_sucesso)) : ?>
+        mostrarPopup(<?= json_encode($mensagem_sucesso) ?>);
+    <?php endif; ?>
 
-// Se existir mensagem de erro, mostra popup (opcional)
-<?php if (!empty($mensagem_erro)) : ?>
-    mostrarPopup(<?= json_encode($mensagem_erro) ?>);
-<?php endif; ?>
+    // Se existir mensagem de erro, mostra popup (opcional)
+    <?php if (!empty($mensagem_erro)) : ?>
+        mostrarPopup(<?= json_encode($mensagem_erro) ?>);
+    <?php endif; ?>
 </script>
 
 <script>
@@ -210,7 +209,7 @@ function mostrarPopup(msg) {
     tomorrow.setDate(tomorrow.getDate() + 1);
     const tomorrowFormatted = tomorrow.toISOString().split('T')[0];
     document.getElementById('data-preferencial').setAttribute('min', tomorrowFormatted);
-    
+
     // Mostrar campo adicional quando "Outro" é selecionado
     document.getElementById('tipo-atendimento').addEventListener('change', function() {
         if (this.value === 'Outro') {
@@ -219,21 +218,21 @@ function mostrarPopup(msg) {
                 const div = document.createElement('div');
                 div.className = 'form-group';
                 div.id = 'outro-tipo-container';
-                
+
                 const label = document.createElement('label');
                 label.htmlFor = 'outro-tipo';
                 label.textContent = 'Especifique o tipo de atendimento:';
-                
+
                 const input = document.createElement('input');
                 input.type = 'text';
                 input.id = 'outro-tipo';
                 input.name = 'outro-tipo';
                 input.className = 'form-control';
                 input.required = true;
-                
+
                 div.appendChild(label);
                 div.appendChild(input);
-                
+
                 this.parentNode.insertAdjacentElement('afterend', div);
             }
         } else {

@@ -1,5 +1,3 @@
-
-
 <link rel="stylesheet" href="css/contato.css">
 
 <?php include 'includes/header.php'; ?>
@@ -17,17 +15,20 @@ $form_data = [
 ];
 
 // Função para limpar dados
-function limpar_dados($data) {
+function limpar_dados($data)
+{
     return htmlspecialchars(strip_tags(trim($data)));
 }
 
 // Função para validar email
-function validar_email($email) {
+function validar_email($email)
+{
     return filter_var($email, FILTER_VALIDATE_EMAIL);
 }
 
 // Função para validar telefone brasileiro
-function validar_telefone($telefone) {
+function validar_telefone($telefone)
+{
     $telefone = preg_replace('/\D/', '', $telefone);
     return preg_match('/^(\d{10,11})$/', $telefone);
 }
@@ -89,9 +90,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $success = true;
         }
         */
-        
+
         $success = true; // Simulando sucesso
-        
+
         // Limpar dados após sucesso
         if ($success) {
             $form_data = [
@@ -108,12 +109,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulário de Contato</title>
-    
+
 </head>
+
 <body>
     <div class="container6">
         <h1 class="form-title">Entre em Contato</h1>
@@ -139,15 +142,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <form method="POST" action="" novalidate>
             <div class="form-group">
                 <label for="nome">Nome Completo *</label>
-                <input 
-                    type="text" 
-                    id="nome" 
-                    name="nome" 
+                <input
+                    type="text"
+                    id="nome"
+                    name="nome"
                     class="form-control <?php echo isset($errors['nome']) ? 'error' : (isset($_POST['nome']) && empty($errors['nome']) ? 'success' : ''); ?>"
                     value="<?php echo htmlspecialchars($form_data['nome']); ?>"
                     placeholder="Digite seu nome completo"
-                    required
-                >
+                    required>
                 <?php if (isset($errors['nome'])): ?>
                     <div class="error-message"><?php echo $errors['nome']; ?></div>
                 <?php endif; ?>
@@ -155,15 +157,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="form-group">
                 <label for="email">Email *</label>
-                <input 
-                    type="email" 
-                    id="email" 
-                    name="email" 
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
                     class="form-control <?php echo isset($errors['email']) ? 'error' : (isset($_POST['email']) && empty($errors['email']) ? 'success' : ''); ?>"
                     value="<?php echo htmlspecialchars($form_data['email']); ?>"
                     placeholder="seu@email.com"
-                    required
-                >
+                    required>
                 <?php if (isset($errors['email'])): ?>
                     <div class="error-message"><?php echo $errors['email']; ?></div>
                 <?php endif; ?>
@@ -171,15 +172,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="form-group">
                 <label for="telefone">Telefone *</label>
-                <input 
-                    type="tel" 
-                    id="telefone" 
-                    name="telefone" 
+                <input
+                    type="tel"
+                    id="telefone"
+                    name="telefone"
                     class="form-control <?php echo isset($errors['telefone']) ? 'error' : (isset($_POST['telefone']) && empty($errors['telefone']) ? 'success' : ''); ?>"
                     value="<?php echo htmlspecialchars($form_data['telefone']); ?>"
                     placeholder="(11) 99999-9999"
-                    required
-                >
+                    required>
                 <?php if (isset($errors['telefone'])): ?>
                     <div class="error-message"><?php echo $errors['telefone']; ?></div>
                 <?php endif; ?>
@@ -187,15 +187,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="form-group">
                 <label for="assunto">Assunto *</label>
-                <input 
-                    type="text" 
-                    id="assunto" 
-                    name="assunto" 
+                <input
+                    type="text"
+                    id="assunto"
+                    name="assunto"
                     class="form-control <?php echo isset($errors['assunto']) ? 'error' : (isset($_POST['assunto']) && empty($errors['assunto']) ? 'success' : ''); ?>"
                     value="<?php echo htmlspecialchars($form_data['assunto']); ?>"
                     placeholder="Qual o motivo do seu contato?"
-                    required
-                >
+                    required>
                 <?php if (isset($errors['assunto'])): ?>
                     <div class="error-message"><?php echo $errors['assunto']; ?></div>
                 <?php endif; ?>
@@ -203,13 +202,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="form-group">
                 <label for="mensagem">Mensagem *</label>
-                <textarea 
-                    id="mensagem" 
-                    name="mensagem" 
+                <textarea
+                    id="mensagem"
+                    name="mensagem"
                     class="form-control <?php echo isset($errors['mensagem']) ? 'error' : (isset($_POST['mensagem']) && empty($errors['mensagem']) ? 'success' : ''); ?>"
                     placeholder="Digite sua mensagem aqui..."
-                    required
-                ><?php echo htmlspecialchars($form_data['mensagem']); ?></textarea>
+                    required><?php echo htmlspecialchars($form_data['mensagem']); ?></textarea>
                 <?php if (isset($errors['mensagem'])): ?>
                     <div class="error-message"><?php echo $errors['mensagem']; ?></div>
                 <?php endif; ?>
@@ -259,7 +257,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             let isValid = true;
             let errorMessage = '';
 
-            switch(fieldName) {
+            switch (fieldName) {
                 case 'nome':
                     if (value.length < 2) {
                         isValid = false;
@@ -304,6 +302,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     </script>
 </body>
+
 </html>
 
 <?php include 'includes/footer.php'; ?>

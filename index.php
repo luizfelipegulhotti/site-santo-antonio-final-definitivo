@@ -3,7 +3,6 @@ $page_title = "Secretaria da Igreja";
 $current_page = "home";
 include 'includes/header.php';
 
-include __DIR__ . "{$_SERVER["REQUEST_URI"]}.php";
 ?>
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 <section class="hero">
@@ -24,13 +23,13 @@ include __DIR__ . "{$_SERVER["REQUEST_URI"]}.php";
 </section>
 
 <div class="cards">
->
+    >
     <div class="card">
-        <a  href="/view/agendamento.php" <?php echo (isset($_GET['page']) && $_GET['page'] == 'agendamento') ? 'class="active"' : ''; ?>>
+        <a href="/view/agendamento.php" <?php echo (isset($_GET['page']) && $_GET['page'] == 'agendamento') ? 'class="active"' : ''; ?>>
             <i class="ri-map-pin-line"></i>
             <h3>agendamento</h3>
         </a>
-    
+
     </div>
 
 
@@ -55,36 +54,36 @@ include __DIR__ . "{$_SERVER["REQUEST_URI"]}.php";
 </div>
 
 <div data-aos="fade-up">
-<div class="sobre">
-    <h2 class="sobre">Sobre Nós</h2>
-    <hr>
-    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita doloribus rem corrupti quasi itaque et tenetur
-        quam maxime pariatur, eius architecto id libero culpa illum quidem suscipit. Saepe, nisi at.</p>
-</div>
+    <div class="sobre">
+        <h2 class="sobre">Sobre Nós</h2>
+        <hr>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Expedita doloribus rem corrupti quasi itaque et tenetur
+            quam maxime pariatur, eius architecto id libero culpa illum quidem suscipit. Saepe, nisi at.</p>
+    </div>
 </div>
 <!-- grid -->
 <div data-aos="fade-up">
-<div class="container">
-    <div class="row">
-        <div class="col-12 col-md-6 mb-4">
-            <h2>Seu título</h2>
-            <img src="img/demon.jpg" class="img-fluid1" alt="Imagem 1">
-            <p>Mais texto caso queira. Isso é só um esboço do esqueleto do site. Você vai vendo e avaliando o que acha.</p>
-        </div>
-        <div class="col-12 col-md-6 mb-4">
-            <h2>Outro título interessante de boas</h2>
-            <p>Algum texto informativo ou curiosidade de sua escolha.</p>
-            <p>Aqui pode ser um vídeo ou música que gravaram.</p>
-            <img src="img/_Já está na hora de você se tornar quem você disse que seria__ Chega de… _ José Carlos Cavalcante.jfif" class="img-fluid" alt="Imagem 2">
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-md-6 mb-4">
+                <h2>Seu título</h2>
+                <img src="img/demon.jpg" class="img-fluid1" alt="Imagem 1">
+                <p>Mais texto caso queira. Isso é só um esboço do esqueleto do site. Você vai vendo e avaliando o que acha.</p>
+            </div>
+            <div class="col-12 col-md-6 mb-4">
+                <h2>Outro título interessante de boas</h2>
+                <p>Algum texto informativo ou curiosidade de sua escolha.</p>
+                <p>Aqui pode ser um vídeo ou música que gravaram.</p>
+                <img src="img/_Já está na hora de você se tornar quem você disse que seria__ Chega de… _ José Carlos Cavalcante.jfif" class="img-fluid" alt="Imagem 2">
+            </div>
         </div>
     </div>
-</div>
 
 </div>
 <div data-aos="fade-up">
-<div class="bg-fixed">
-    <p>Mateus 6:34: "Não vos inquieteis, pois, pelo dia de amanhã; porque o dia de amanhã cuidará de si mesmo. Basta a cada dia o seu mal."</p>
-</div>
+    <div class="bg-fixed">
+        <p>Mateus 6:34: "Não vos inquieteis, pois, pelo dia de amanhã; porque o dia de amanhã cuidará de si mesmo. Basta a cada dia o seu mal."</p>
+    </div>
 </div>
 
 <h2 class="nossa">Nossa equipe</h2>
@@ -126,7 +125,7 @@ include __DIR__ . "{$_SERVER["REQUEST_URI"]}.php";
 </div>
 
 <script>
-    document.addEventListener('DOMContentLoaded', function () {
+    document.addEventListener('DOMContentLoaded', function() {
         const cards = document.querySelectorAll('.card2');
         const dotsContainer = document.querySelector('.dots');
         const prevBtn = document.getElementById('prev');
@@ -213,6 +212,6 @@ include __DIR__ . "{$_SERVER["REQUEST_URI"]}.php";
 
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
-  AOS.init();
+    AOS.init();
 </script>
 <?php include 'includes/footer.php'; ?>
