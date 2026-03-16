@@ -1,65 +1,135 @@
 <?php
+
+require_once __DIR__ . '/../config/Database.php';
+
+/**
+ * Model de Usuário
+ */
 class Usuario {
     private $conn;
-    private $table_name = "usuario";
-
-    private int $id;
-    private string $nome;
-    private string $email;
-    private string $telefone;
-
-    public function __construct(PDO $db, string $nome, string $email, string $telefone) {
-        $this->conn = $db;
-        $this->nome = $nome;
-        $this->email = $email;
-        $this->telefone = $telefone;
-    }
-
-        public function getConn() {return $this->conn;}
-
-	public function getId(): int {return $this->id;}
-
-	public function getNome(): string {return $this->nome;}
-
-	public function getEmail(): string {return $this->email;}
-
-	public function getTelefone(): string {return $this->telefone;}
-
-	public function setConn( $conn): void {$this->conn = $conn;}
-
-	public function setId(int $id): void {$this->id = $id;}
-
-	public function setNome(string $nome): void {$this->nome = $nome;}
-
-	public function setEmail(string $email): void {$this->email = $email;}
-
-	public function setTelefone(string $telefone): void {$this->telefone = $telefone;}
-
-	
-        
+    private $table = 'usuarios';
     
-
-    // Criar novo usuário
-    public function salvar() {
-        $query = "INSERT INTO " . $this->table_name . "
-            (nome, email, telefone)
-            VALUES (:nome, :email, :senha, :telefone)";
+    public $id;
+    public $nome;
+    public $email;
+    public $senha;
+    public $tipo_usuario;
+    public $ativo;
+    
+    public function __construct() {
+        $database = Database::getInstance();
+        $this->conn = $database->getConnection();
+    }
+    
+    /**
+     * Criar novo usuário
+     */
+    public function criar() {
+        $query = "INSERT INTO " . $this->table . " 
+                  SET nome = :nome, 
+                      email = :email, 
+                      senha = :senha, 
+                      tipo_usuario = :tipo_usuario";
         
         $stmt = $this->conn->prepare($query);
-
-        $stmt->bindParam(":nome", $this->nome);
-        $stmt->bindParam(":email", $this->email);
-        $stmt->bindParam(":telefone", $this->telefone);
-
+        
+        // Sanitizar dados
+        $this->nome = htmlspecialchars(strip_tags($this->nome));
+        $this->email = htmlspecialchars(strip_tags($this->email));
+        $this->senha = password_hash($this->senha, PASSWORD_DEFAULT);
+        $this->tipo_usuario = htmlspecialchars(strip_tags($this->tipo_usuario));
+        
+        // Bind dos parâmetros
+        $stmt->bindParam(':nome', $this->nome);
+        $stmt->bindParam(':email', $this->email);
+        $stmt->bindParam(':senha', $this->senha);
+        $stmt->bindParam(':tipo_usuario', $this->tipo_usuario);
+        
+        if($stmt->execute()) {
+            return true;
+        }
+        return false;
+    }
+    
+    /**
+     * Buscar usuário por email
+     */
+    public function buscarPorEmail($email) {
+        $query = "SELECT * FROM " . $this->table . " WHERE email = :email AND ativo = 1 LIMIT 1";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bindParam(':email', $email);
+        $stmt->execute();
+        
+        return $stmt->fetch(PDO::FETCH_ASSOC);
+    }
+    
+    /**
+     * Buscar usuário por ID
+     */
+    public function buscarPorId($id) {
+        $query = "SELECT id, nome, email, tipo_usuario, ativo, data_criacao 
+                  FROM " . $this->table . " 
+                  WHERE id = :id LIMIT 1";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bindParam(':id', $id);
+        $stmt->execute();
+        
+        return $stmt->fetch(PDO::FETCH_ASSOC);
+    }
+    
+    /**
+     * Verificar se email já existe
+     */
+    public function emailExiste($email) {
+        $query = "SELECT id FROM " . $this->table . " WHERE email = :email LIMIT 1";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bindParam(':email', $email);
+        $stmt->execute();
+        
+        return $stmt->rowCount() > 0;
+    }
+    
+    /**
+     * Atualizar último acesso
+     */
+    public function atualizarUltimoAcesso($id) {
+        $query = "UPDATE " . $this->table . " 
+                  SET ultima_atualizacao = CURRENT_TIMESTAMP 
+                  WHERE id = :id";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bindParam(':id', $id);
+        
         return $stmt->execute();
     }
-
-    // Buscar usuário por email (útil para login)
-    public function buscarPorEmail($email) {
-        $query = "SELECT * FROM " . $this->table_name . " WHERE email = :email LIMIT 1";
+    
+    /**
+     * Listar todos os usuários (para admin)
+     */
+    public function listarTodos() {
+        $query = "SELECT id, nome, email, tipo_usuario, ativo, data_criacao 
+                  FROM " . $this->table . " 
+                  ORDER BY data_criacao DESC";
+        
         $stmt = $this->conn->prepare($query);
-        $stmt->bindParam(":email", $email);
         $stmt->execute();
-        return $stmt;
+        
+        return $stmt->fetchAll(PDO::FETCH_ASSOC);
+    }
+    
+    /**
+     * Desativar usuário
+     */
+    public function desativar($id) {
+        $query = "UPDATE " . $this->table . " SET ativo = 0 WHERE id = :id";
+        
+        $stmt = $this->conn->prepare($query);
+        $stmt->bindParam(':id', $id);
+        
+        return $stmt->execute();
     }
 }
+?>

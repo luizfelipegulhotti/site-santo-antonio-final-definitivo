@@ -1,10 +1,35 @@
 <?php
+// Verificar autenticação
+require_once 'includes/auth_check.php';
+
 $page_title = "Secretaria da Igreja";
 $current_page = "home";
 include 'includes/header.php';
-
 ?>
 <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+<!-- Barra de usuário logado -->
+<div style="background: #667eea; color: white; padding: 10px 0;">
+    <div class="container">
+        <div class="d-flex justify-content-between align-items-center">
+            <span>
+                <i class="bi bi-person-circle me-2"></i>
+                Bem-vindo, <strong><?php echo htmlspecialchars($usuario_logado['nome']); ?></strong>
+            </span>
+            <div>
+                <?php if ($usuario_logado['tipo'] === 'admin'): ?>
+                    <a href="admin/dashboard.php" class="btn btn-sm btn-light me-2">
+                        <i class="bi bi-speedometer2 me-1"></i>Painel Admin
+                    </a>
+                <?php endif; ?>
+                <a href="logout.php" class="btn btn-sm btn-outline-light">
+                    <i class="bi bi-box-arrow-right me-1"></i>Sair
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
 <section class="hero">
     <div class="hero-content">
         <div class="hero-text">
@@ -23,15 +48,12 @@ include 'includes/header.php';
 </section>
 
 <div class="cards">
-    >
     <div class="card">
         <a href="/view/agendamento.php" <?php echo (isset($_GET['page']) && $_GET['page'] == 'agendamento') ? 'class="active"' : ''; ?>>
             <i class="ri-map-pin-line"></i>
             <h3>agendamento</h3>
         </a>
-
     </div>
-
 
     <div class="card">
         <a href="teste.php">
@@ -61,6 +83,7 @@ include 'includes/header.php';
             quam maxime pariatur, eius architecto id libero culpa illum quidem suscipit. Saepe, nisi at.</p>
     </div>
 </div>
+
 <!-- grid -->
 <div data-aos="fade-up">
     <div class="container">
@@ -78,8 +101,8 @@ include 'includes/header.php';
             </div>
         </div>
     </div>
-
 </div>
+
 <div data-aos="fade-up">
     <div class="bg-fixed">
         <p>Mateus 6:34: "Não vos inquieteis, pois, pelo dia de amanhã; porque o dia de amanhã cuidará de si mesmo. Basta a cada dia o seu mal."</p>
@@ -133,7 +156,6 @@ include 'includes/header.php';
         let currentIndex = 0;
         const totalCards = cards.length;
 
-        // Criar os dots para navegação
         for (let i = 0; i < totalCards; i++) {
             const dot = document.createElement('div');
             dot.classList.add('dot');
@@ -142,14 +164,11 @@ include 'includes/header.php';
             dotsContainer.appendChild(dot);
         }
 
-        // Inicialização
         updateCards();
 
-        // Event listeners
         prevBtn.addEventListener('click', goToPrev);
         nextBtn.addEventListener('click', goToNext);
 
-        // Funções
         function goToNext() {
             currentIndex = (currentIndex + 1) % totalCards;
             updateCards();
@@ -169,7 +188,6 @@ include 'includes/header.php';
             cards.forEach((card, index) => {
                 card.classList.remove('active', 'prev', 'next', 'far-prev', 'far-next');
 
-                // Calcular posição relativa ao card atual
                 let position = (index - currentIndex + totalCards) % totalCards;
 
                 if (position === 0) {
@@ -181,13 +199,11 @@ include 'includes/header.php';
                 }
             });
 
-            // Atualizar dots
             document.querySelectorAll('.dot').forEach((dot, index) => {
                 dot.classList.toggle('active', index === currentIndex);
             });
         }
 
-        // Touch events para dispositivos móveis
         let touchStartX = 0;
         let touchEndX = 0;
 
